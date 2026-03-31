@@ -1,0 +1,12 @@
+public class Autor extends Pessoa {
+    private String biografia;
+
+    public Autor(String nome, String email, String biografia) {
+        super(nome, email);
+        this.biografia = biografia;
+    }
+
+    public String getBiografia() {
+        return biografia;
+    }
+}
